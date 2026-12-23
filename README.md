@@ -1,6 +1,6 @@
-# BimmerDiag — Adapted OBDb data
+# BavaCheck — Adapted OBDb data
 
-This repository distributes the OBDb-derived vehicle measurement definitions used in BimmerDiag, an independent automotive diagnostic application.
+This repository distributes the OBDb-derived vehicle measurement definitions used in BavaCheck, an independent automotive diagnostic application.
 
 ## Attribution and license
 
@@ -10,4 +10,4 @@ Data adapted from [OBDb](https://github.com/OBDb) and its contributors, under [C
 
 Selected documented read-only signals, French and English labels, normalized physical units, plausibility limits, and candidate vehicle compatibility filters. The measurement catalog is organized into eight thematic files. Climate and oil pressure definitions are provided in separate files. Actual ECU compatibility depends on the vehicle and its response.
 
-This repository provides data definitions only. BimmerDiag is independent and is not affiliated with BMW AG or OBDb.
+This repository provides data definitions only. BavaCheck is independent and is not affiliated with BMW AG or OBDb.
