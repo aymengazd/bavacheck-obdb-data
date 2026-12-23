@@ -1,0 +1,25 @@
+{
+  "attribution": "OBDb and its contributors",
+  "license": "CC-BY-SA-4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "adaptation": "Engine oil pressure signal, converted from bar to kPa. Chassis families are a BimmerDiag applicability filter, not a guarantee of ECU support.",
+  "identifier": 22639,
+  "address": 18,
+  "bytes": 2,
+  "kilopascalsPerCount": 0.1,
+  "families": [
+    {"chassis": ["F20", "F21", "F40"], "source": "https://github.com/OBDb/BMW-1-Series/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F22", "F23", "F45", "F46", "G42"], "source": "https://github.com/OBDb/BMW-2-Series/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F30", "F31", "F34", "F80", "G20", "G21", "G28", "G80", "G81"], "source": "https://github.com/OBDb/BMW-3-Series/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F32", "F33", "F36", "F82", "F83", "G22", "G23", "G26"], "source": "https://github.com/OBDb/BMW-4-Series/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F10", "F11", "F18", "G30", "G31", "G38"], "source": "https://github.com/OBDb/BMW-5-Series/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["G11", "G12"], "source": "https://github.com/OBDb/BMW-7-Series/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F48", "F49"], "source": "https://github.com/OBDb/BMW-X1/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F25", "G01"], "source": "https://github.com/OBDb/BMW-X3/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F26", "G02"], "source": "https://github.com/OBDb/BMW-X4/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F15", "F85", "G05"], "source": "https://github.com/OBDb/BMW-X5/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["F16", "F86"], "source": "https://github.com/OBDb/BMW-X6/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["G07"], "source": "https://github.com/OBDb/BMW-X7/blob/main/signalsets/v3/default.json"},
+    {"chassis": ["G29"], "source": "https://github.com/OBDb/BMW-Z4/blob/main/signalsets/v3/default.json"}
+  ]
+}

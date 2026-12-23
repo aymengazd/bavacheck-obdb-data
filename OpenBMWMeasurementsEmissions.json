@@ -1,0 +1,2428 @@
+{
+  "attribution": "OBDb and its contributors",
+  "license": "CC-BY-SA-4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "adaptation": "Selected model-specific read-only UDS signals, translated labels, normalized units and candidate chassis coverage. Debug-only signals, omitted physical units and unsupported bit layouts are excluded.",
+  "profiles": [
+    {
+      "model": "BMW-1-Series",
+      "source": "https://github.com/OBDb/BMW-1-Series/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 13,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F20",
+            "F21",
+            "F40",
+            "F52",
+            "F70"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2020,
+            "years": [
+              2022,
+              2023,
+              2024,
+              2025
+            ],
+            "from": 2027
+          },
+          "fields": [
+            {
+              "id": "1SERIES_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-2-Series",
+      "source": "https://github.com/OBDb/BMW-2-Series/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 28,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F22",
+            "F23",
+            "F44",
+            "F45",
+            "F46",
+            "F74",
+            "G42",
+            "U06"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022,
+              2023,
+              2024
+            ],
+            "from": 2026
+          },
+          "fields": [
+            {
+              "id": "2SERIES_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 41,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F22",
+            "F23",
+            "F44",
+            "F45",
+            "F46",
+            "F74",
+            "G42",
+            "U06"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2020,
+            "years": [
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "2SERIES_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-3-Series",
+      "source": "https://github.com/OBDb/BMW-3-Series/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 30,
+          "address": 18,
+          "identifier": 18640,
+          "minimumLength": 2,
+          "interval": 30,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2016
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "3SERIES_ESTIMATED_DIST_UNTIL",
+              "en": "Estimated distance until the gasoline particulate filter is full of ash",
+              "fr": "Distance estimée avant saturation du filtre essence en cendres",
+              "group": "emissions",
+              "unit": "km",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 10.0,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 655350
+            }
+          ]
+        },
+        {
+          "catalogOrder": 37,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2022
+            ],
+            "from": 2027
+          },
+          "fields": [
+            {
+              "id": "3SERIES_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 41,
+          "address": 18,
+          "identifier": 21960,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2016
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "3SERIES_T_SENS_BEFORE_GPF_1",
+              "en": "Temperature sensor before the gasoline particulate filter, bank 1",
+              "fr": "Température en amont du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 42,
+          "address": 18,
+          "identifier": 21966,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2016
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "3SERIES_T_SENS_AFTER_GPF_1",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 1",
+              "fr": "Température en aval du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 43,
+          "address": 18,
+          "identifier": 21969,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2016
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "3SERIES_T_SENS_AFTER_GPF_2",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 2",
+              "fr": "Température en aval du filtre essence, banc 2",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 49,
+          "address": 18,
+          "identifier": 22404,
+          "minimumLength": 4,
+          "interval": 30,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2016
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "3SERIES_OP_TIME_SINCE_LAST",
+              "en": "Operating time since the last successful regeneration",
+              "fr": "Temps de fonctionnement depuis la dernière régénération",
+              "group": "emissions",
+              "unit": "s",
+              "offset": 0,
+              "count": 4,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 1.0,
+              "bias": 0,
+              "minimum": -2147483648,
+              "maximum": 2147483647
+            }
+          ]
+        },
+        {
+          "catalogOrder": 50,
+          "address": 18,
+          "identifier": 22427,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2016
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "3SERIES_T_PF_BANK_1",
+              "en": "Temperature in the particulate filter, bank 1",
+              "fr": "Température dans le filtre à particules, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 52,
+          "address": 18,
+          "identifier": 22441,
+          "minimumLength": 2,
+          "interval": 2,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2016
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "3SERIES_RAW_P_GPF_P_SENS",
+              "en": "Raw pressure value, gasoline particulate filter pressure sensor",
+              "fr": "Pression du capteur de filtre essence",
+              "group": "emissions",
+              "unit": "kPa",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": -3276,
+              "maximum": 3276
+            }
+          ]
+        },
+        {
+          "catalogOrder": 62,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F30",
+            "F31",
+            "F34",
+            "F35",
+            "G20",
+            "G21",
+            "G28"
+          ],
+          "filter": {
+            "from": 2011
+          },
+          "debugFilter": {
+            "to": 2015,
+            "years": [
+              2019,
+              2022
+            ],
+            "from": 2025
+          },
+          "fields": [
+            {
+              "id": "3SERIES_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280,
+              "nullMinimum": -273.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-4-Series",
+      "source": "https://github.com/OBDb/BMW-4-Series/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 21,
+          "address": 18,
+          "identifier": 18640,
+          "minimumLength": 2,
+          "interval": 30,
+          "chassis": [
+            "F32",
+            "F33",
+            "F36",
+            "G22",
+            "G23",
+            "G26"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2017,
+            "years": [
+              2020,
+              2021
+            ],
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "4SERIES_ESTIMATED_DIST_UNTIL",
+              "en": "Estimated distance until the gasoline particulate filter is full of ash",
+              "fr": "Distance estimée avant saturation du filtre essence en cendres",
+              "group": "emissions",
+              "unit": "km",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 10.0,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 655350
+            }
+          ]
+        },
+        {
+          "catalogOrder": 33,
+          "address": 18,
+          "identifier": 21960,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F32",
+            "F33",
+            "F36",
+            "G22",
+            "G23",
+            "G26"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2021,
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "4SERIES_T_SENS_BEFORE_GPF_1",
+              "en": "Temperature sensor before the gasoline particulate filter, bank 1",
+              "fr": "Température en amont du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 34,
+          "address": 18,
+          "identifier": 21966,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F32",
+            "F33",
+            "F36",
+            "G22",
+            "G23",
+            "G26"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2021,
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "4SERIES_T_SENS_AFTER_GPF_1",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 1",
+              "fr": "Température en aval du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 35,
+          "address": 18,
+          "identifier": 21969,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F32",
+            "F33",
+            "F36",
+            "G22",
+            "G23",
+            "G26"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2021,
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "4SERIES_T_SENS_AFTER_GPF_2",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 2",
+              "fr": "Température en aval du filtre essence, banc 2",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 41,
+          "address": 18,
+          "identifier": 22404,
+          "minimumLength": 4,
+          "interval": 30,
+          "chassis": [
+            "F32",
+            "F33",
+            "F36",
+            "G22",
+            "G23",
+            "G26"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2017,
+            "years": [
+              2020,
+              2021
+            ],
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "4SERIES_OP_TIME_SINCE_LAST",
+              "en": "Operating time since the last successful regeneration",
+              "fr": "Temps de fonctionnement depuis la dernière régénération",
+              "group": "emissions",
+              "unit": "s",
+              "offset": 0,
+              "count": 4,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 1.0,
+              "bias": 0,
+              "minimum": -2147483648,
+              "maximum": 2147483647
+            }
+          ]
+        },
+        {
+          "catalogOrder": 43,
+          "address": 18,
+          "identifier": 22441,
+          "minimumLength": 2,
+          "interval": 2,
+          "chassis": [
+            "F32",
+            "F33",
+            "F36",
+            "G22",
+            "G23",
+            "G26"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2017,
+            "years": [
+              2020,
+              2021
+            ],
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "4SERIES_RAW_P_GPF_P_SENS",
+              "en": "Raw pressure value, gasoline particulate filter pressure sensor",
+              "fr": "Pression du capteur de filtre essence",
+              "group": "emissions",
+              "unit": "kPa",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": -3276,
+              "maximum": 3276
+            }
+          ]
+        },
+        {
+          "catalogOrder": 54,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F32",
+            "F33",
+            "F36",
+            "G22",
+            "G23",
+            "G26"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2016,
+            "years": [
+              2020,
+              2021
+            ],
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "4SERIES_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-5-Series",
+      "source": "https://github.com/OBDb/BMW-5-Series/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 29,
+          "address": 18,
+          "identifier": 18640,
+          "minimumLength": 2,
+          "interval": 30,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_ESTIMATED_DIST_UNTIL",
+              "en": "Estimated distance until the gasoline particulate filter is full of ash",
+              "fr": "Distance estimée avant saturation du filtre essence en cendres",
+              "group": "emissions",
+              "unit": "km",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 10.0,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 655350
+            }
+          ]
+        },
+        {
+          "catalogOrder": 36,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2011
+          },
+          "debugFilter": {
+            "to": 2020,
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "5SERIES_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 44,
+          "address": 18,
+          "identifier": 21960,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_T_SENS_BEFORE_GPF_1",
+              "en": "Temperature sensor before the gasoline particulate filter, bank 1",
+              "fr": "Température en amont du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 45,
+          "address": 18,
+          "identifier": 21966,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_T_SENS_AFTER_GPF_1",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 1",
+              "fr": "Température en aval du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 46,
+          "address": 18,
+          "identifier": 21969,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_T_SENS_AFTER_GPF_2",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 2",
+              "fr": "Température en aval du filtre essence, banc 2",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 53,
+          "address": 18,
+          "identifier": 22404,
+          "minimumLength": 4,
+          "interval": 30,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2017,
+            "years": [
+              2019
+            ],
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_OP_TIME_SINCE_LAST",
+              "en": "Operating time since the last successful regeneration",
+              "fr": "Temps de fonctionnement depuis la dernière régénération",
+              "group": "emissions",
+              "unit": "s",
+              "offset": 0,
+              "count": 4,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 1.0,
+              "bias": 0,
+              "minimum": -2147483648,
+              "maximum": 2147483647
+            }
+          ]
+        },
+        {
+          "catalogOrder": 54,
+          "address": 18,
+          "identifier": 22427,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2017,
+            "years": [
+              2019
+            ],
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_T_PF_BANK_1",
+              "en": "Temperature in the particulate filter, bank 1",
+              "fr": "Température dans le filtre à particules, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 56,
+          "address": 18,
+          "identifier": 22441,
+          "minimumLength": 2,
+          "interval": 2,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2017
+          },
+          "debugFilter": {
+            "to": 2017,
+            "years": [
+              2019
+            ],
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_RAW_P_GPF_P_SENS",
+              "en": "Raw pressure value, gasoline particulate filter pressure sensor",
+              "fr": "Pression du capteur de filtre essence",
+              "group": "emissions",
+              "unit": "kPa",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": -3276,
+              "maximum": 3276
+            }
+          ]
+        },
+        {
+          "catalogOrder": 63,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F07",
+            "F10",
+            "F11",
+            "F18",
+            "G30",
+            "G31",
+            "G38",
+            "G60",
+            "G61"
+          ],
+          "filter": {
+            "from": 2011
+          },
+          "debugFilter": {
+            "to": 2017,
+            "from": 2022
+          },
+          "fields": [
+            {
+              "id": "5SERIES_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280,
+              "nullMinimum": -273.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-6-Series",
+      "source": "https://github.com/OBDb/BMW-6-Series/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-7-Series",
+      "source": "https://github.com/OBDb/BMW-7-Series/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 15,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F01",
+            "F02",
+            "F04",
+            "G11",
+            "G12",
+            "G70"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "7SERIES_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 22,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F01",
+            "F02",
+            "F04",
+            "G11",
+            "G12",
+            "G70"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "7SERIES_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-M2",
+      "source": "https://github.com/OBDb/BMW-M2/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 6,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F87",
+            "G87"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2023,
+            "from": 2025
+          },
+          "fields": [
+            {
+              "id": "M2_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-M3",
+      "source": "https://github.com/OBDb/BMW-M3/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 8,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F80",
+            "G80",
+            "G81"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2022,
+            "from": 2024
+          },
+          "fields": [
+            {
+              "id": "M3_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-M4",
+      "source": "https://github.com/OBDb/BMW-M4/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 15,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "G82",
+            "G83"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2025,
+            "from": 2027
+          },
+          "fields": [
+            {
+              "id": "M4_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-M5",
+      "source": "https://github.com/OBDb/BMW-M5/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-X1",
+      "source": "https://github.com/OBDb/BMW-X1/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 28,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F48",
+            "U11"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2021,
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "X1_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-X2",
+      "source": "https://github.com/OBDb/BMW-X2/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-X3",
+      "source": "https://github.com/OBDb/BMW-X3/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 24,
+          "address": 18,
+          "identifier": 18640,
+          "minimumLength": 2,
+          "interval": 30,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X3_ESTIMATED_DIST_UNTIL",
+              "en": "Estimated distance until the gasoline particulate filter is full of ash",
+              "fr": "Distance estimée avant saturation du filtre essence en cendres",
+              "group": "emissions",
+              "unit": "km",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 10.0,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 655350
+            }
+          ]
+        },
+        {
+          "catalogOrder": 29,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2021
+          },
+          "debugFilter": {
+            "to": 2023,
+            "from": 2026
+          },
+          "fields": [
+            {
+              "id": "X3_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 33,
+          "address": 18,
+          "identifier": 21960,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X3_T_SENS_BEFORE_GPF_1",
+              "en": "Temperature sensor before the gasoline particulate filter, bank 1",
+              "fr": "Température en amont du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 34,
+          "address": 18,
+          "identifier": 21966,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X3_T_SENS_AFTER_GPF_1",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 1",
+              "fr": "Température en aval du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 35,
+          "address": 18,
+          "identifier": 21969,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X3_T_SENS_AFTER_GPF_2",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 2",
+              "fr": "Température en aval du filtre essence, banc 2",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 41,
+          "address": 18,
+          "identifier": 22404,
+          "minimumLength": 4,
+          "interval": 30,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X3_OP_TIME_SINCE_LAST",
+              "en": "Operating time since the last successful regeneration",
+              "fr": "Temps de fonctionnement depuis la dernière régénération",
+              "group": "emissions",
+              "unit": "s",
+              "offset": 0,
+              "count": 4,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 1.0,
+              "bias": 0,
+              "minimum": -2147483648,
+              "maximum": 2147483647
+            }
+          ]
+        },
+        {
+          "catalogOrder": 42,
+          "address": 18,
+          "identifier": 22427,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X3_T_PF_BANK_1",
+              "en": "Temperature in the particulate filter, bank 1",
+              "fr": "Température dans le filtre à particules, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 44,
+          "address": 18,
+          "identifier": 22441,
+          "minimumLength": 2,
+          "interval": 2,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X3_RAW_P_GPF_P_SENS",
+              "en": "Raw pressure value, gasoline particulate filter pressure sensor",
+              "fr": "Pression du capteur de filtre essence",
+              "group": "emissions",
+              "unit": "kPa",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": -3276,
+              "maximum": 3276
+            }
+          ]
+        },
+        {
+          "catalogOrder": 52,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F25",
+            "F97",
+            "G01",
+            "G08",
+            "G45"
+          ],
+          "filter": {
+            "from": 2011
+          },
+          "debugFilter": {
+            "to": 2018,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2025
+          },
+          "fields": [
+            {
+              "id": "X3_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-X4",
+      "source": "https://github.com/OBDb/BMW-X4/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 18,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F26",
+            "F98",
+            "G02"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2023,
+            "from": 2025
+          },
+          "fields": [
+            {
+              "id": "X4_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 25,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F26",
+            "F98",
+            "G02"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2018,
+            "years": [
+              2020,
+              2021,
+              2022,
+              2023
+            ],
+            "from": 2025
+          },
+          "fields": [
+            {
+              "id": "X4_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-X5",
+      "source": "https://github.com/OBDb/BMW-X5/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 25,
+          "address": 18,
+          "identifier": 18640,
+          "minimumLength": 2,
+          "interval": 30,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": {
+            "from": 2019
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X5_ESTIMATED_DIST_UNTIL",
+              "en": "Estimated distance until the gasoline particulate filter is full of ash",
+              "fr": "Distance estimée avant saturation du filtre essence en cendres",
+              "group": "emissions",
+              "unit": "km",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 10.0,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 655350
+            }
+          ]
+        },
+        {
+          "catalogOrder": 31,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": {
+            "from": 2018
+          },
+          "debugFilter": {
+            "to": 2019,
+            "years": [
+              2022
+            ],
+            "from": 2027
+          },
+          "fields": [
+            {
+              "id": "X5_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 34,
+          "address": 18,
+          "identifier": 21960,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": {
+            "from": 2019
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X5_T_SENS_BEFORE_GPF_1",
+              "en": "Temperature sensor before the gasoline particulate filter, bank 1",
+              "fr": "Température en amont du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 35,
+          "address": 18,
+          "identifier": 21966,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": {
+            "from": 2019
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X5_T_SENS_AFTER_GPF_1",
+              "en": "Temperature sensor after the gasoline particulate filter, bank 1",
+              "fr": "Température en aval du filtre essence, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 40,
+          "address": 18,
+          "identifier": 22404,
+          "minimumLength": 4,
+          "interval": 30,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": {
+            "from": 2019
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X5_OP_TIME_SINCE_LAST",
+              "en": "Operating time since the last successful regeneration",
+              "fr": "Temps de fonctionnement depuis la dernière régénération",
+              "group": "emissions",
+              "unit": "s",
+              "offset": 0,
+              "count": 4,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 1.0,
+              "bias": 0,
+              "minimum": -2147483648,
+              "maximum": 2147483647
+            }
+          ]
+        },
+        {
+          "catalogOrder": 41,
+          "address": 18,
+          "identifier": 22427,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": {
+            "from": 2019
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X5_T_PF_BANK_1",
+              "en": "Temperature in the particulate filter, bank 1",
+              "fr": "Température dans le filtre à particules, banc 1",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.14,
+              "minimum": -3549,
+              "maximum": 3003
+            }
+          ]
+        },
+        {
+          "catalogOrder": 43,
+          "address": 18,
+          "identifier": 22441,
+          "minimumLength": 2,
+          "interval": 2,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": {
+            "from": 2019
+          },
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X5_RAW_P_GPF_P_SENS",
+              "en": "Raw pressure value, gasoline particulate filter pressure sensor",
+              "fr": "Pression du capteur de filtre essence",
+              "group": "emissions",
+              "unit": "kPa",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": -3276,
+              "maximum": 3276
+            }
+          ]
+        },
+        {
+          "catalogOrder": 49,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 2,
+          "chassis": [
+            "F15",
+            "F85",
+            "F95",
+            "G05",
+            "G18"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2018,
+            "years": [
+              2021,
+              2022
+            ],
+            "from": 2025
+          },
+          "fields": [
+            {
+              "id": "X5_CAT_T",
+              "en": "Exhaust gas temperature after catalytic converter",
+              "fr": "Température d’échappement après catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": true,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -40,
+              "maximum": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-X6",
+      "source": "https://github.com/OBDb/BMW-X6/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-X7",
+      "source": "https://github.com/OBDb/BMW-X7/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 14,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "G07"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X7_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 21,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "G07"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2019,
+            "from": 2021
+          },
+          "fields": [
+            {
+              "id": "X7_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-XM",
+      "source": "https://github.com/OBDb/BMW-XM/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-Z4",
+      "source": "https://github.com/OBDb/BMW-Z4/blob/main/signalsets/v3/default.json",
+      "commands": [
+        {
+          "catalogOrder": 14,
+          "address": 18,
+          "identifier": 19547,
+          "minimumLength": 4,
+          "interval": 2,
+          "chassis": [
+            "G29"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2021,
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "Z4_EGT_CALC",
+              "en": "Exhaust gas calculated temperature",
+              "fr": "Température calculée des gaz d’échappement",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 2,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": 0,
+              "minimum": 0,
+              "maximum": 1200
+            }
+          ]
+        },
+        {
+          "catalogOrder": 21,
+          "address": 18,
+          "identifier": 22575,
+          "minimumLength": 2,
+          "interval": 5,
+          "chassis": [
+            "G29"
+          ],
+          "filter": null,
+          "debugFilter": {
+            "to": 2021,
+            "from": 2023
+          },
+          "fields": [
+            {
+              "id": "Z4_CAT_T",
+              "en": "Catalyst temperature",
+              "fr": "Température du catalyseur",
+              "group": "emissions",
+              "unit": "°C",
+              "offset": 0,
+              "count": 2,
+              "signed": false,
+              "littleEndian": false,
+              "scale": 0.1,
+              "bias": -273.15,
+              "minimum": -273.15,
+              "maximum": 6280,
+              "nullMinimum": -273.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "BMW-i3",
+      "source": "https://github.com/OBDb/BMW-i3/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-i3s",
+      "source": "https://github.com/OBDb/BMW-i3s/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-i4",
+      "source": "https://github.com/OBDb/BMW-i4/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-i5",
+      "source": "https://github.com/OBDb/BMW-i5/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-i8",
+      "source": "https://github.com/OBDb/BMW-i8/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-iX",
+      "source": "https://github.com/OBDb/BMW-iX/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-iX1",
+      "source": "https://github.com/OBDb/BMW-iX1/blob/main/signalsets/v3/default.json",
+      "commands": []
+    },
+    {
+      "model": "BMW-iX3",
+      "source": "https://github.com/OBDb/BMW-iX3/blob/main/signalsets/v3/default.json",
+      "commands": []
+    }
+  ]
+}
